@@ -376,14 +376,16 @@ nav {
     display: flex;
     gap: 50px;
     padding: 40px;          
-    align-items: center;
+    align-items: stretch;
     border-radius: 20px;
+    margin-bottom: 80px;
 }
 
 .features-list {
     flex: 1;
     display: flex;
     flex-direction: column;
+    justify-content: center;
     gap: 30px;
 }
 
@@ -418,13 +420,18 @@ nav {
 
 .features-image {
     flex: 1;
+    display: flex;
+    min-height: 100%;
 }
 
 .features-image img {
     width: 100%;
     border-radius: 20px;
     height: 300px;
+    height: 100%;
     object-fit: cover;
+    border-radius: 20px;
+    display: block;
 }
 
 /* Отзывы */
